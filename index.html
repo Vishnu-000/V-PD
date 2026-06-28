@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishnu Vardhan Kurmindla | VLSI Physical Design Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Vishnu Vardhan Kurmindla, VLSI Physical Design Engineer specializing in ASIC RTL-to-GDSII flow, timing closure, STA, and DRC/LVS verification.">
+    <meta name="keywords" content="Physical Design Engineer, VLSI, ASIC, RTL to GDSII, Synopsys ICC2, PrimeTime, StarRC, Floorplanning, STA, Timing Closure, Hyderabad">
+    <meta name="author" content="Vishnu Vardhan Kurmindla">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Share+Tech+Mono&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Vishnu</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#asic-flow" class="nav-link">ASIC Flow</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#project-detail" class="nav-link">Block Design</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="tech-badge">ASIC FLOW: RTL-TO-GDSII</div>
+                <h1 class="hero-title">VISHNUVARDHAN <span class="accent-text">KURMINDLA</span></h1>
+                <h2 class="hero-subtitle">Physical Design Engineer <span class="dim">&bull;</span> Trained Fresher</h2>
+                <p class="hero-intro">
+                    Specialized in block-level physical design flows down to 28nm technology nodes. Hands-on experience optimizing floorplanning, power distribution networks (PDN), cell placement, clock tree synthesis (CTS), routing, and closing timing violations using Synopsys design suites.
+                </p>
+                <div class="tech-specs-summary">
+                    <div class="spec-widget">
+                        <span class="widget-label">PROCESS NODE</span>
+                        <span class="widget-value text-glow">28nm / 32nm</span>
+                    </div>
+                    <div class="spec-widget">
+                        <span class="widget-label">TARGET FREQUENCY</span>
+                        <span class="widget-value text-glow">450 MHz</span>
+                    </div>
+                    <div class="spec-widget">
+                        <span class="widget-label">CORE CAD SUITE</span>
+                        <span class="widget-value text-glow">Synopsys</span>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#asic-flow" class="btn btn-primary">
+                        <span>Inspect ASIC Flow</span>
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Contact Details</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <!-- Silicon Die Layout CAD Mockup -->
+                <div class="die-layout-container">
+                    <div class="die-border"></div>
+                    <div class="die-pad-ring">
+                        <div class="die-pad pt"></div><div class="die-pad pl"></div>
+                        <div class="die-pad pb"></div><div class="die-pad pr"></div>
+                    </div>
+                    <div class="die-core">
+                        <div class="macro-block block-a"><span>RAM_40x12</span></div>
+                        <div class="macro-block block-b"><span>RAM_128x8</span></div>
+                        <div class="macro-block block-c"><span>PLL_CORE</span></div>
+                        <div class="std-cell-rows">
+                            <div class="row"></div><div class="row"></div>
+                            <div class="row"></div><div class="row"></div>
+                            <div class="row"></div><div class="row"></div>
+                        </div>
+                        <div class="clock-tree-lines">
+                            <svg viewBox="0 0 100 100" class="cts-svg">
+                                <path d="M50,90 L50,50 M50,50 L20,50 M50,50 L80,50 M20,50 L20,30 M20,50 L20,70 M80,50 L80,30 M80,50 L80,70" stroke="rgba(13, 148, 136, 0.3)" stroke-width="1.5" fill="none" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="die-status">
+                        <div class="status-indicator active"></div>
+                        <span class="status-msg">DESIGN: ORCA_TOP_BLOCK</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Summary -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[01. PROFILE]</span>
+                <h2 class="section-title">Design Summary</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-grid">
+                <!-- Left Column: Portrait and Toolstack -->
+                <div class="about-aside scroll-reveal">
+                    <div class="about-image-card">
+                        <div class="cad-corner tl"></div><div class="cad-corner tr"></div>
+                        <div class="cad-corner bl"></div><div class="cad-corner br"></div>
+                        <img src="profile.jpg" alt="Vishnuvardhan Kurmindla" class="about-profile-img">
+                    </div>
+                    
+                    <div class="tools-showcase">
+                        <h3>Design & Signoff Toolstack</h3>
+                        <div class="tool-badges-list">
+                            <div class="tool-badge">
+                                <span class="tool-label">ICC2</span>
+                                <span class="tool-desc">Physical Implementation</span>
+                            </div>
+                            <div class="tool-badge">
+                                <span class="tool-label">Design Compiler</span>
+                                <span class="tool-desc">RTL Synthesis</span>
+                            </div>
+                            <div class="tool-badge">
+                                <span class="tool-label">PrimeTime</span>
+                                <span class="tool-desc">Static Timing Signoff</span>
+                            </div>
+                            <div class="tool-badge">
+                                <span class="tool-label">StarRC</span>
+                                <span class="tool-desc">Parasitic Extraction</span>
+                            </div>
+                            <div class="tool-badge">
+                                <span class="tool-label">Vivado</span>
+                                <span class="tool-desc">FPGA Compilation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Text Summary -->
+                <div class="about-text scroll-reveal">
+                    <p>
+                        I am a Physical Design Engineer with specialized training in full ASIC backend implementation. My skills cover floorplanning, power grid design, logic cell placement, clock tree synthesis (CTS) latency control, global and detailed routing, Static Timing Analysis (STA), and physical verification (DRC, LVS) flow.
+                    </p>
+                    <p>
+                        I have hands-on experience navigating block-level workflows using Synopsys compiler design tools, automating processes in Linux, and debugging timing slacks (setup/hold violations) across corners. Equipped with standard concepts in digital circuits and CMOS layout, I am looking for entry-level opportunities to work in tape-out teams.
+                    </p>
+                    <div class="interests-block">
+                        <h4 class="interests-title">ASIC Focus Areas:</h4>
+                        <ul class="interests-list">
+                            <li>Floorplanning & Aspect Ratio Optimization</li>
+                            <li>Static Timing Analysis & Slack Debugging</li>
+                            <li>Unified Power Format (UPF) configurations</li>
+                            <li>Electromigration (EM) & Signal Integrity</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ASIC Flow Map Section (Interactive) -->
+    <section class="asic-flow-section section-padding bg-darker" id="asic-flow">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[02. DESIGN PIPELINE]</span>
+                <h2 class="section-title">ASIC Flow Implementation</h2>
+                <div class="divider"></div>
+                <p class="section-desc">Interactive roadmap detailing the sequence of steps executed during block implementation.</p>
+            </div>
+            
+            <div class="asic-flow-container">
+                <!-- Left Hand Steps List -->
+                <div class="flow-steps scroll-reveal" id="flowSteps">
+                    <div class="flow-step-item active" data-step="floorplanning">
+                        <span class="step-num">01</span>
+                        <span class="step-name">Floorplanning</span>
+                    </div>
+                    <div class="flow-step-item" data-step="powerplanning">
+                        <span class="step-num">02</span>
+                        <span class="step-name">Power Planning</span>
+                    </div>
+                    <div class="flow-step-item" data-step="placement">
+                        <span class="step-num">03</span>
+                        <span class="step-name">Placement</span>
+                    </div>
+                    <div class="flow-step-item" data-step="cts">
+                        <span class="step-num">04</span>
+                        <span class="step-name">Clock Tree Synthesis (CTS)</span>
+                    </div>
+                    <div class="flow-step-item" data-step="routing">
+                        <span class="step-num">05</span>
+                        <span class="step-name">Routing (Global & Detailed)</span>
+                    </div>
+                    <div class="flow-step-item" data-step="sta">
+                        <span class="step-num">06</span>
+                        <span class="step-name">Static Timing Analysis (STA)</span>
+                    </div>
+                    <div class="flow-step-item" data-step="signoff">
+                        <span class="step-num">07</span>
+                        <span class="step-name">Physical Signoff (DRC/LVS)</span>
+                    </div>
+                </div>
+                
+                <!-- Right Hand Info Box -->
+                <div class="flow-details-box scroll-reveal" id="flowDetailsBox">
+                    <div class="details-header">
+                        <h3 class="details-title" id="detailsTitle">Floorplanning</h3>
+                        <span class="details-status">SIGNED OFF</span>
+                    </div>
+                    <div class="details-body">
+                        <p class="details-paragraph" id="detailsParagraph">
+                            Determined core aspect ratios, cell utilization parameters, macro placements, and channel spacing variables. Configured IO pad assignments and boundary margins while placing decoupling caps to address IR drop issues at later phases.
+                        </p>
+                        <div class="details-meta">
+                            <div class="meta-item">
+                                <span class="meta-label">Primary Tool:</span>
+                                <span class="meta-value" id="detailsTool">Synopsys ICC2</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label">Key Parameters:</span>
+                                <span class="meta-value" id="detailsParams">Core Utilization, Aspect Ratio, Blockages</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section class="experience section-padding" id="experience">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[03. TRAINING HISTORY]</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="experience-timeline">
+                <div class="experience-card scroll-reveal">
+                    <div class="exp-header">
+                        <div class="exp-company-block">
+                            <h3 class="exp-company">VLSI GURU, Bengaluru</h3>
+                            <span class="exp-role">Physical Design Trainee</span>
+                        </div>
+                        <span class="exp-duration">April 2025 – December 2025</span>
+                    </div>
+                    <div class="exp-body">
+                        <p class="exp-summary">
+                            Completed professional trainee curriculum focused on complete block-level Netlist-to-GDSII flows using industrial Synopsys suites.
+                        </p>
+                        <ul class="exp-bullets">
+                            <li>Executed full block-level Netlist-to-GDSII flow using Synopsys ICC2, Design Compiler, PrimeTime, and StarRC.</li>
+                            <li>Optimized floorplans, macro array setups, CTS trees, routing channels, and timing paths to ensure DRC-clean GDS layout.</li>
+                            <li>Applied low-power design rules utilizing Unified Power Format (UPF) templates to isolate domains and configure clock-gating cells.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Block Project Design Detail -->
+    <section class="project-detail section-padding bg-darker" id="project-detail">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[04. BLOCK STUDY]</span>
+                <h2 class="section-title">Block Implementation Case Study</h2>
+                <div class="divider"></div>
+                <h3 class="project-subtitle">28nm ORCA_TOP Block Level Netlist to GDSII</h3>
+            </div>
+            
+            <div class="case-study-grid">
+                <!-- Visual Stats Panel -->
+                <div class="stats-panel scroll-reveal">
+                    <h4 class="panel-header">BLOCK METRICS RECORD</h4>
+                    <div class="panel-grid">
+                        <div class="panel-item">
+                            <span class="p-val">28 nm</span>
+                            <span class="p-lbl">Technology Node</span>
+                        </div>
+                        <div class="panel-item">
+                            <span class="p-val">58.47K</span>
+                            <span class="p-lbl">Instance Count</span>
+                        </div>
+                        <div class="panel-item">
+                            <span class="p-val">450 MHz</span>
+                            <span class="p-lbl">Target Frequency</span>
+                        </div>
+                        <div class="panel-item">
+                            <span class="p-val">40</span>
+                            <span class="p-lbl">Macros Placed</span>
+                        </div>
+                        <div class="panel-item">
+                            <span class="p-val">7</span>
+                            <span class="p-lbl">Clocks Configured</span>
+                        </div>
+                        <div class="panel-item">
+                            <span class="p-val">9</span>
+                            <span class="p-lbl">Metal Routing Layers</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Written Description Panel -->
+                <div class="desc-panel scroll-reveal">
+                    <h4 class="panel-header">IMPLEMENTATION DATASHEET</h4>
+                    <div class="flow-narrative">
+                        <div class="narrative-step">
+                            <span class="step-title">Floorplanning & Power Grid Setup</span>
+                            <p>Configured boundaries, macro placement layout, keepout margins, and halos. Drafted the Power Distribution Network (PDN) containing rings, straps, and cell rails, validating target IR drop tolerances.</p>
+                        </div>
+                        <div class="narrative-step">
+                            <span class="step-title">Placement & Clock Tree Synthesis (CTS)</span>
+                            <p>Completed cell placement and solved wiring congestion. Constructed CTS paths targeting minimum skew, configuring clock buffer dimensions to manage insertion delays and limit clock dynamic power.</p>
+                        </div>
+                        <div class="narrative-step">
+                            <span class="step-title">Routing, STA & Physical Signoff</span>
+                            <p>Routed signals cleanly through 9 metal layers while matching spacing bounds. Verified paths in PrimeTime, fixing setup/hold violations via sizing/buffering ECOs. Cleared LVS and DRC check constraints.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="skills section-padding" id="skills">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[05. TECHNICAL MATRIX]</span>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="skills-columns">
+                <div class="skills-col scroll-reveal">
+                    <h3>ASIC Design Flow</h3>
+                    <ul class="skills-list-block">
+                        <li><strong>Floorplanning:</strong> Aspect Ratio, Core Utilization, Macro layouts, Halos, IO pads</li>
+                        <li><strong>Power Planning:</strong> Power Rings, Straps, cell rails, IR drop principles</li>
+                        <li><strong>Cell Placement:</strong> Congestion analysis, cell densities, keepout regions</li>
+                        <li><strong>CTS:</strong> Skew/latency control, Clock buffer scaling, CTS tree layout</li>
+                        <li><strong>Routing:</strong> Global & Detailed Routing rules, Antenna margins, Via stacks</li>
+                    </ul>
+                </div>
+                
+                <div class="skills-col scroll-reveal">
+                    <h3>Analysis & Automation</h3>
+                    <ul class="skills-list-block">
+                        <li><strong>STA Signoff:</strong> Setup/Hold margins, Signal Integrity, Crosstalk, OCV penalties</li>
+                        <li><strong>Physical Signoff:</strong> DRC/LVS debugging, electromigration checks</li>
+                        <li><strong>Low Power Design:</strong> UPF fundamentals, clock gating cells, power domains</li>
+                        <li><strong>Automation Scripts:</strong> TCL (basic scripts), Linux Shell Scripting</li>
+                        <li><strong>Core Concepts:</strong> CMOS fundamentals, Digital Electronics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section-padding bg-darker" id="education">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[06. ACADEMICS & CREDENTIALS]</span>
+                <h2 class="section-title">Education & Certifications</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="edu-grid">
+                <!-- Academic Column -->
+                <div class="edu-col scroll-reveal">
+                    <h3 class="col-title">Academic Qualifications</h3>
+                    <div class="timeline">
+                        <div class="t-item">
+                            <span class="t-date">2025 – 2027 (Expected)</span>
+                            <h4 class="t-title">M.Tech in Embedded Systems & VLSI</h4>
+                            <span class="t-inst">JNTUH / Nalla Narsimha Reddy Group of Institutions</span>
+                        </div>
+                        <div class="t-item">
+                            <span class="t-date">2022 – 2025</span>
+                            <h4 class="t-title">B.Tech in Electronics & Communication Engineering</h4>
+                            <span class="t-inst">JNTUH / Institute of Aeronautical Engineering | CGPA: 7.60/10</span>
+                        </div>
+                        <div class="t-item">
+                            <span class="t-date">2019 – 2022</span>
+                            <h4 class="t-title">Diploma in Electronics & Communication Engineering</h4>
+                            <span class="t-inst">Government Institute of Electronics | CGPA: 8.80/10</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Certifications Column -->
+                <div class="edu-col scroll-reveal">
+                    <h3 class="col-title">VLSI Training</h3>
+                    <div class="certs-list">
+                        <div class="cert-item">
+                            <h4 class="cert-title">Advanced VLSI Physical Design & Static Timing Analysis</h4>
+                            <span class="cert-org">VLSI GURU, Bengaluru | Apr 2025 - Dec 2025</span>
+                        </div>
+                        <div class="cert-item">
+                            <h4 class="cert-title">VSD - Physical Design Flow</h4>
+                            <span class="cert-org">Udemy</span>
+                        </div>
+                        
+                        <div class="hobbies-card">
+                            <h4 class="hobbies-title">Interests</h4>
+                            <div class="hobbies-grid">
+                                <span class="hobby-tag">Chess</span>
+                                <span class="hobby-tag">Cricket</span>
+                                <span class="hobby-tag">Photography</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Signoff section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">[07. SIGN-OFF CONTACT]</span>
+                <h2 class="section-title">Connectivity</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="contact-box scroll-reveal">
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <h3>Connect with the Engineer</h3>
+                        <p>I am willing to relocate and ready to adapt to tight tape-out schedules. Let's review my design capabilities.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="method-item">
+                                <span class="m-lbl">EMAIL</span>
+                                <a href="mailto:kvishnu.sde@gmail.com" class="m-val text-glow" id="email-text">kvishnu.sde@gmail.com</a>
+                                <button class="copy-button" data-copy="kvishnu.sde@gmail.com">Copy</button>
+                            </div>
+                            <div class="method-item">
+                                <span class="m-lbl">PHONE</span>
+                                <a href="tel:+918367696306" class="m-val text-glow">+91 8367696306</a>
+                                <button class="copy-button" data-copy="+918367696306">Copy</button>
+                            </div>
+                            <div class="method-item">
+                                <span class="m-lbl">LOCATION</span>
+                                <span class="m-val">Hyderabad, Telangana, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-links-box">
+                        <a href="https://linkedin.com/in/kvishnu-v0426/" target="_blank" class="contact-card-btn linkedin">
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <div class="shift-declaration">
+                            <strong>Note:</strong> Open to entry-level Physical Design positions. Adaptable to shift works and tape-out targets.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <p>&copy; 2026 Vishnuvardhan Kurmindla. Built for professional VLSI review.</p>
+            <div class="footer-meta">
+                <span>ORCA_TOP_BLOCK</span>
+                <span>STATUS: DRC_CLEAN</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
